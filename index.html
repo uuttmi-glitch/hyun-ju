@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html class="light" lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>김한결 - 포트폴리오</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  
+  <!-- Custom Tailwind Config -->
+  <script src="./tailwind.config.js"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased selection:bg-primary selection:text-on-primary min-h-screen flex flex-col">
+  
+  <!-- TopAppBar -->
+  <header class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile h-16 w-full">
+    <button aria-label="Menu" class="text-primary dark:text-on-surface hover:opacity-70 transition-opacity duration-300">
+      <span class="material-symbols-outlined" data-icon="menu">menu</span>
+    </button>
+    <span class="font-display-lg-mobile text-headline-md tracking-tighter text-primary dark:text-on-surface">CREATOR</span>
+    <button aria-label="Mail" class="text-primary dark:text-on-surface hover:opacity-70 transition-opacity duration-300">
+      <span class="material-symbols-outlined" data-icon="mail">mail</span>
+    </button>
+  </header>
+
+  <main class="flex-grow pt-24 pb-section-gap px-margin-mobile flex flex-col gap-section-gap">
+    <!-- Hero Section -->
+    <section class="fade-in-up pt-12 flex flex-col gap-stack-lg">
+      <h1 class="font-display-lg-mobile text-display-lg-mobile text-primary leading-tight">
+        창의적인 시각으로 가치를 만드는 디자이너, 김한결입니다.
+      </h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant">
+        UX/UI 디자이너 | 서울 기반
+      </p>
+    </section>
+
+    <!-- About Section -->
+    <section class="fade-in-up flex flex-col gap-stack-lg">
+      <div class="w-full aspect-[4/5] bg-surface-container-high rounded-xl overflow-hidden relative">
+        <img alt="Profile portrait" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAP-63E1h6ZkiLbTrtp-7MLtc3PCKVhIZbWhn-NiJgoS2DQiQZhlgL1GXx1YYwwsDNW9IG9-s-1N9ApE3YXCyFANnO2I5AIx4eN1is-ZSU1oSRqd6Qem7UPnmIH39ICzl8CTQU49GYnCc_hmS3mhSFWrc3ekNVHBkhcKGcPQ8vy99nn0tmM66DJRBu0lzMyPwgFOBnVSlmxpP3qqWkv-A-xjIa-w9u0bQxB2JaiRgHDMkARMd-jcDpW4YcTnwIVTcuk0OMIJkNwkkNs"/>
+      </div>
+      <p class="font-body-lg text-body-lg text-primary leading-relaxed">
+        사용자 중심의 경험을 설계하며, 복잡한 문제를 단순하고 명확한 디자인 솔루션으로 해결하는 것을 즐깁니다.
+      </p>
+    </section>
+
+    <!-- Works Section -->
+    <section class="fade-in-up flex flex-col gap-stack-lg" id="works">
+      <h2 class="font-headline-md text-headline-md text-primary">작업물</h2>
+      <div class="flex flex-col gap-stack-lg">
+        <!-- Work Item 1 -->
+        <article class="group cursor-pointer">
+          <div class="w-full aspect-[4/3] bg-surface-container overflow-hidden rounded-lg mb-stack-sm">
+            <img alt="Smart Home App Redesign" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-in-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFvfe7KR-6KlT9cAGTzcvhjzeFOumScsCRqhilRJ0y3fPkopQEdoOzyZBXx_IclawA3tINUoE0IeWP0kKzCRgL18BB-ToOXOSnKE7hV5oZfZMMikFb1VvWZLyDVSJr7I0SoH84AbQwGF3VLGG0e3U6a4LZOGaRK46Upm19zonkoWlbuYo9SLvEaKSqtw8A0fjJr8EwBv4J04raEZ0HrmeapzhsLLhXXDVWFwNAOQLWfMidJ2uLTj4Uy5C46PA-nXCMMSsx0Y62mFvk"/>
+          </div>
+          <h3 class="font-label-sm text-label-sm text-primary">스마트 홈 앱 리디자인</h3>
+        </article>
+        <!-- Work Item 2 -->
+        <article class="group cursor-pointer">
+          <div class="w-full aspect-[4/3] bg-surface-container overflow-hidden rounded-lg mb-stack-sm">
+            <img alt="Eco Brand Identity" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-in-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYwcaashPWmHaIT-QqEEqaAz_gnd1qw0wi5eXuN0ZkMKZUPY2M8MvIJTsgE0eVtYSrmguHUyZ-UQleTwoNURrip-Pw4HJOM1VOUatCP-zk8NZof8GZJ5gxBovsZ7g0_PFI_xjJIBjKiMwbuwePUViMEi-7QXrKaqJE1v-crk3aQ88Jo18WUJdyjYXrDTxaQfdUKLrPeAz42pC6LeUv95a7q8UcTaJaeHCjCd1B0dwXqo0K9T6KQnyMVw2cUaadXJzS-n__FILE56hi"/>
+          </div>
+          <h3 class="font-label-sm text-label-sm text-primary">친환경 브랜드 브랜딩</h3>
+        </article>
+        <!-- Work Item 3 -->
+        <article class="group cursor-pointer">
+          <div class="w-full aspect-[4/3] bg-surface-container overflow-hidden rounded-lg mb-stack-sm">
+            <img alt="Exhibition Website" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-in-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8WtB_h7poAiCka7YTxQUHaj-OTQQ7tYLROgDPJ3vCItu-6HsVvqJiJabyzyoS5tdJYo03A-pXyUMsscro5QQgc8oUNKQY7UrDB7aEEmoCjWhGCM-Dn-Iek-gW3QFWzgfTI7Qlm7HUlqQ8xGyFSAn8uS9CjrC_iFEDAI_txq_jCZYM9uObCSYvis_fgujrIa33IDaJBUqVWGOgZ51yyI8paPB6YSJwqLcP52NKcKWaARt8AY0xQgXIphmywgRzn3jbAmPov3gjotk3"/>
+          </div>
+          <h3 class="font-label-sm text-label-sm text-primary">전시 웹사이트 구축</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="fade-in-up flex flex-col gap-stack-lg" id="skills">
+      <h2 class="font-headline-md text-headline-md text-primary">기술</h2>
+      <div class="flex flex-wrap gap-stack-sm">
+        <span class="bg-surface-container px-4 py-2 font-label-sm text-label-sm text-on-surface">Figma</span>
+        <span class="bg-surface-container px-4 py-2 font-label-sm text-label-sm text-on-surface">Adobe XD</span>
+        <span class="bg-surface-container px-4 py-2 font-label-sm text-label-sm text-on-surface">React</span>
+        <span class="bg-surface-container px-4 py-2 font-label-sm text-label-sm text-on-surface">Tailwind CSS</span>
+        <span class="bg-surface-container px-4 py-2 font-label-sm text-label-sm text-on-surface">User Research</span>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="fade-in-up flex flex-col gap-stack-lg" id="experience">
+      <h2 class="font-headline-md text-headline-md text-primary">경력</h2>
+      <div class="relative border-l border-outline-variant pl-6 flex flex-col gap-stack-lg ml-2">
+        <div class="relative">
+          <div class="absolute -left-[29px] top-1.5 w-3 h-3 bg-primary rounded-full border-2 border-background"></div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant mb-1">2022 - 현재</p>
+          <p class="font-body-md text-body-md text-primary">A 디자인 스튜디오 시니어 디자이너</p>
+        </div>
+        <div class="relative">
+          <div class="absolute -left-[29px] top-1.5 w-3 h-3 bg-surface-variant rounded-full border-2 border-background"></div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant mb-1">2020 - 2022</p>
+          <p class="font-body-md text-body-md text-primary">B 테크놀로지 UI 디자이너</p>
+        </div>
+        <div class="relative">
+          <div class="absolute -left-[29px] top-1.5 w-3 h-3 bg-surface-variant rounded-full border-2 border-background"></div>
+          <p class="font-label-sm text-label-sm text-on-surface-variant mb-1">2018 - 2020</p>
+          <p class="font-body-md text-body-md text-primary">C 크리에이티브 에이전시 주니어 디자이너</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="fade-in-up flex flex-col gap-stack-lg pt-12" id="contact">
+      <h2 class="font-headline-md text-headline-md text-primary">함께 협업하고 싶으신가요?</h2>
+      <div class="flex flex-col gap-stack-md">
+        <a class="w-full bg-primary text-on-primary py-4 px-6 text-center font-label-sm text-label-sm rounded-DEFAULT hover:bg-secondary transition-colors duration-300" href="#">이메일 보내기</a>
+        <a class="w-full bg-transparent border border-primary text-primary py-4 px-6 text-center font-label-sm text-label-sm rounded-DEFAULT hover:bg-surface-container transition-colors duration-300" href="#">LinkedIn</a>
+        <a class="w-full bg-transparent border border-primary text-primary py-4 px-6 text-center font-label-sm text-label-sm rounded-DEFAULT hover:bg-surface-container transition-colors duration-300" href="#">Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-surface-container-lowest dark:bg-surface-container-highest w-full py-section-gap flex flex-col items-center gap-stack-md px-margin-mobile text-center opacity-80 hover:opacity-100 transition-opacity">
+    <div class="font-headline-md text-headline-md text-primary mb-stack-sm">CREATOR</div>
+    <div class="flex gap-gutter mb-stack-md">
+      <a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">LinkedIn</a>
+      <a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">Behance</a>
+      <a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">Email</a>
+    </div>
+    <p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 Independent Creator. All rights reserved.</p>
+  </footer>
+
+  <!-- Side Navigation Drawer -->
+  <div class="fixed inset-0 z-[60] pointer-events-none" id="nav-drawer">
+    <div class="absolute inset-0 bg-surface-dim/50 backdrop-blur-sm opacity-0 transition-opacity duration-300 pointer-events-none" id="nav-overlay"></div>
+    <nav class="absolute top-0 right-0 h-full w-80 bg-surface dark:bg-surface-dim flex flex-col p-stack-lg transform translate-x-full transition-transform duration-300 pointer-events-auto shadow-2xl">
+      <div class="flex justify-between items-center mb-section-gap">
+        <span class="font-display-lg text-headline-md text-primary">Navigation</span>
+        <button class="text-primary hover:opacity-70 transition-opacity" id="close-nav">
+          <span class="material-symbols-outlined" data-icon="close">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-stack-lg flex-grow">
+        <a class="flex items-center gap-stack-md font-body-lg text-body-lg text-on-surface-variant hover:bg-surface-container-low transition-colors p-2 rounded-lg group" href="#works">
+          <span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" data-icon="grid_view">grid_view</span> Works
+        </a>
+        <a class="flex items-center gap-stack-md font-body-lg text-body-lg text-on-surface-variant hover:bg-surface-container-low transition-colors p-2 rounded-lg group" href="#about">
+          <span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" data-icon="person">person</span> About
+        </a>
+        <a class="flex items-center gap-stack-md font-body-lg text-body-lg text-on-surface-variant hover:bg-surface-container-low transition-colors p-2 rounded-lg group" href="#skills">
+          <span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" data-icon="bolt">bolt</span> Skills
+        </a>
+        <a class="flex items-center gap-stack-md font-body-lg text-body-lg text-on-surface-variant hover:bg-surface-container-low transition-colors p-2 rounded-lg group" href="#contact">
+          <span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" data-icon="alternate_email">alternate_email</span> Contact
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

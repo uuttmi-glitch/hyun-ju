@@ -1,0 +1,6 @@
+{
+  "name": "Han-Gyeol Kim Portfolio",
+  "description": "A high-end minimalist static portfolio website built with purely HTML, CSS, and vanilla JS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
